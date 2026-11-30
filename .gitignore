@@ -1,0 +1,9 @@
+.vs/
+x64/
+Debug/
+Release/
+*.tlog
+*.lastbuildstate
+*.ipch
+*.suo
+*.user
